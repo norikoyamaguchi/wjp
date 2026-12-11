@@ -1,0 +1,253 @@
+{
+  "contact": {
+    "user": "info",
+    "domain": "norikoyamaguchi.com"
+  },
+  "socials": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/norikoyamaguchi.official",
+      "icon": "assets/icons/instagram.svg"
+    },
+    {
+      "id": "pinterest",
+      "label": "Pinterest",
+      "url": "https://de.pinterest.com/norikoyamaguchi_official/",
+      "icon": "assets/icons/pinterest.svg"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "",
+      "icon": "assets/icons/facebook.svg",
+      "hidden": true
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "url": "",
+      "icon": "assets/icons/x.svg",
+      "hidden": true
+    }
+  ],
+  "ui": {
+    "pause": "スライドショーを一時停止",
+    "play": "スライドショーを再生",
+    "photo": "撮影",
+    "separator": "、",
+    "colon": "："
+  },
+  "sections": [
+    {
+      "id": "statement",
+      "type": "text",
+      "title": "ステートメント",
+      "body": []
+    },
+    {
+      "id": "grants",
+      "type": "list",
+      "title": "助成・受賞・レジデンス",
+      "groups": [
+        {
+          "year": "2008年",
+          "items": [
+            "平成20年度文化庁新進芸術家海外留学制度研修員としてドイツにて研修"
+          ]
+        },
+        {
+          "year": "2007年",
+          "items": [
+            "平成19年度　ポーラ美術振興財団在外研修員としてドイツにて研修"
+          ]
+        },
+        {
+          "year": "2006年",
+          "items": [
+            "国際芸術センター青森　アーティスト・イン・レジデンス参加"
+          ]
+        },
+        {
+          "year": "2004年",
+          "items": [
+            "Schinkel Progressive Residency ドイツ、ベルリンでアーティスト・イン・レジデンス参加"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "type": "list",
+      "title": "個展",
+      "groups": [
+        {
+          "year": "2006年",
+          "items": [
+            "日仏会館　恵比寿／東京"
+          ]
+        },
+        {
+          "year": "2002・05・07年",
+          "items": [
+            "ギャラリーアートポイント　銀座／東京"
+          ]
+        },
+        {
+          "year": "2001年",
+          "items": [
+            "exhibit Gallery LIVE　銀座／東京"
+          ]
+        },
+        {
+          "year": "2000年",
+          "items": [
+            "ギャラリーいそがや　新橋／東京"
+          ]
+        },
+        {
+          "year": "1999年",
+          "items": [
+            "ギャラリーアートワークス　三島／静岡",
+            "翰林画廊　福岡／福岡"
+          ]
+        },
+        {
+          "year": "1998年",
+          "items": [
+            "TOKI Art Space　青山／東京",
+            "ギャラリーU　目黒／東京"
+          ]
+        },
+        {
+          "year": "1996・97年",
+          "items": [
+            "モリスギャラリー　銀座／東京"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group",
+      "type": "list",
+      "title": "グループ展",
+      "groups": [
+        {
+          "year": "2008年",
+          "items": [
+            "Holland Paper Biennial 2008　Rijswijk Museum, CODA Museum Apeldoorn／オランダ",
+            "Who are our neighbours, Hotel MariaKapel, Hoorn／オランダ",
+            "KUNSTINVASION, Blumengrossmarkt Berlin／ドイツ",
+            "induction 08, gaswerk Weimar／ドイツ",
+            "「2 x Three Beauties—The Charites」generalpublic Berlin／ドイツ",
+            "East Weaves West: Basketry from Japan and Britain　Hove Museum／イギリス"
+          ]
+        },
+        {
+          "year": "2007年",
+          "items": [
+            "East Weaves West: Basketry from Japan and Britain　Collins Gallery／スコットランド",
+            "第20回バスケタリー展, 墨田リバーサイドホールギャラリー／東京，伊丹市立工芸センター／兵庫"
+          ]
+        },
+        {
+          "year": "2006年",
+          "items": [
+            "第19回バスケタリー展　愛知文化センター　アートスペース／名古屋",
+            "アーティストたちの年賀状展　Progres／セルビア・モンテネグロ",
+            "「SUSPENDED　浮影」　国際芸術センター青森／青森市"
+          ]
+        },
+        {
+          "year": "2005年",
+          "items": [
+            "第13回国際丹南アートフェスティバル2005—アジアの紙と現代美術—　武生・福井・大阪",
+            "バスケタリー展　ギャラリー蒼 sou／仙台"
+          ]
+        },
+        {
+          "year": "2004年",
+          "items": [
+            "WORKS ON PAPER/WORKS ON PAPER Snyderman-Works Galleries/Philadelphia, PA, USA",
+            "FIBER BIENNALE 2004 Snyderman-Works Galleries/Philadelphia, PA, USA",
+            "かご展　指先から広がる4つの世界　平塚市美術館／神奈川",
+            "SOFA New York/Chicago 2004 NY/IL, USA"
+          ]
+        },
+        {
+          "year": "2003年",
+          "items": [
+            "Narrative and Fabrications Central Market Art Gallery/Lancaster, PA, USA"
+          ]
+        },
+        {
+          "year": "2002年",
+          "items": [
+            "第15回バスケタリー展　千疋屋ギャラリー／京橋"
+          ]
+        },
+        {
+          "year": "2001年",
+          "items": [
+            "CGL展　ギャラリーアートサロンII／千葉",
+            "第14回バスケタリー展　千疋屋ギャラリー／京橋"
+          ]
+        },
+        {
+          "year": "2000年",
+          "items": [
+            "FIBER AS ART part IX　ギャラリースペース21／新橋"
+          ]
+        },
+        {
+          "year": "1999年",
+          "items": [
+            "第12回バスケタリー展　千疋屋ギャラリー／京橋",
+            "FIBER AS ART part VII　ギャラリースペース12／新橋",
+            "アーティストの周縁／Artist’s proof　TOKI Art Space／青山",
+            "「consecrate to you —を捧げよう」展　モリスギャラリー／銀座"
+          ]
+        },
+        {
+          "year": "1998年",
+          "items": [
+            "ワークショップのあと展　千疋屋ギャラリー／京橋",
+            "第3回ART公募　入選　ギャラリー賞受賞"
+          ]
+        },
+        {
+          "year": "1997年",
+          "items": [
+            "WALKING MUSEUM in TAKASHIMAYA TIMES SQUARE—ボーダレスな作家たちによる展覧会—　高島屋新宿店"
+          ]
+        },
+        {
+          "year": "1996年",
+          "items": [
+            "東京藝術大学大学院修了制作展　東京都美術館"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "type": "list",
+      "title": "収蔵",
+      "groups": []
+    }
+  ],
+  "captions": {
+    "slide-01.jpg": {
+      "exhibition": "個展　ギャラリーアートポイント　銀座／東京",
+      "year": "2005",
+      "photographer": "Hideto Nagatsuka",
+      "photographer_lang": "en"
+    },
+    "slide-02.jpg": {
+      "exhibition": "個展　ギャラリーアートワークス　三島／静岡",
+      "year": "1999",
+      "photographer": "Hideto Nagatsuka",
+      "photographer_lang": "en"
+    }
+  }
+}
